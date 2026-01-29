@@ -4,7 +4,7 @@ This repo is for a future local DNS installation using Technitium via Docker alo
 
 # Configuration
 
-https://oisd.nl/ will be used.  To do so following the instructions listed below:
+https://oisd.nl/ will be used with the following instructions:
 
 1. Click "Settings"
 2. Click "Blocking"
